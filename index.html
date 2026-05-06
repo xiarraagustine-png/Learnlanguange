@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Language Learning Hub</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            color: white;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            padding: 20px;
+            background: rgba(0,0,0,0.2);
+        }
+
+        section {
+            margin: 20px;
+            padding: 15px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #333;
+            color: white;
+        }
+
+        #result {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌍 Language Learning Hub</h1>
+    <p>Belajar bahasa dengan mudah dan menyenangkan</p>
+</header>
+
+<section>
+    <h2>📚 Vocabulary</h2>
+    <ul>
+        <li>🇮🇹 Ciao = Halo</li>
+        <li>🇫🇷 Bonjour = Selamat pagi</li>
+        <li>🇬🇧 Hello = Halo</li>
+        <li>🇨🇳 你好 (Nǐ hǎo) = Halo</li>
+    </ul>
+</section>
+
+<section>
+    <h2>📝 Contoh Kalimat</h2>
+    <p>🇮🇹 Io amo imparare lingue (Aku suka belajar bahasa)</p>
+    <p>🇫🇷 Je suis étudiant (Saya adalah pelajar)</p>
+    <p>🇬🇧 I love learning languages</p>
+</section>
+
+<section>
+    <h2>🎯 Quiz</h2>
+    <p>Apa arti dari "Bonjour"?</p>
+
+    <button onclick="checkAnswer('a')">Halo</button>
+    <button onclick="checkAnswer('b')">Selamat pagi</button>
+    <button onclick="checkAnswer('c')">Terima kasih</button>
+
+    <p id="result"></p>
+</section>
+
+<script>
+function checkAnswer(answer) {
+    let result = "";
+
+    if (answer === "b") {
+        result = "Benar! 🎉";
+    } else {
+        result = "Salah, coba lagi ya!";
+    }
+
+    document.getElementById("result").innerText = result;
+}
+</script>
+
+</body>
+</html>
